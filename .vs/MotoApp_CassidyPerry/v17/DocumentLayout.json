@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\moto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\moto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423015822_AddIconToMoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250423015822_AddIconToMoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\controllers\\motocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:controllers\\motocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\models\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:models\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\moto\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\moto\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\moto\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\moto\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\moto\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\moto\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\moto\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\moto\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423000134_AddDriverNumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250423000134_AddDriverNumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250422224552_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250422224552_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|c:\\users\\cassi\\source\\repos\\motoapp_cassidyperry\\motoapp_cassidyperry.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F882587-9494-4F55-A360-0082DC9031FF}|MotoApp_CassidyPerry.csproj|solutionrelative:motoapp_cassidyperry.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250423015822_AddIconToMoto.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423015822_AddIconToMoto.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250423015822_AddIconToMoto.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423015822_AddIconToMoto.cs",
+              "RelativeToolTip": "Migrations\\20250423015822_AddIconToMoto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T01:58:23.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Moto\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Moto\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T23:43:54.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Moto\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Details.cshtml",
+              "RelativeToolTip": "Views\\Moto\\Details.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T23:43:27.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Moto\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Moto\\Edit.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T23:42:38.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Moto\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Index.cshtml",
+              "RelativeToolTip": "Views\\Moto\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T23:24:53.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:55:29.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "Models\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Models\\SeedData.cs",
+              "RelativeToolTip": "Models\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:53:06.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MotoController.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Controllers\\MotoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MotoController.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Controllers\\MotoController.cs",
+              "RelativeToolTip": "Controllers\\MotoController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAzwGwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:43:24.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Moto.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Models\\Moto.cs",
+              "RelativeDocumentMoniker": "Models\\Moto.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Models\\Moto.cs",
+              "RelativeToolTip": "Models\\Moto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:38:37.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\HelloWorld\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeToolTip": "Views\\HelloWorld\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T22:14:58.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "Views\\HelloWorld\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeToolTip": "Views\\HelloWorld\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T22:30:23.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HelloWorldController.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Controllers\\HelloWorldController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HelloWorldController.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Controllers\\HelloWorldController.cs",
+              "RelativeToolTip": "Controllers\\HelloWorldController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:11:28.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250422224552_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250422224552_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250422224552_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250422224552_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250422224552_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:45:52.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Moto\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Moto\\Create.cshtml",
+              "RelativeToolTip": "Views\\Moto\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T23:44:29.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250423000134_AddDriverNumber.cs",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423000134_AddDriverNumber.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250423000134_AddDriverNumber.cs",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Migrations\\20250423000134_AddDriverNumber.cs",
+              "RelativeToolTip": "Migrations\\20250423000134_AddDriverNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T00:01:34.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T22:25:57.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MotoApp_CassidyPerry",
+              "DocumentMoniker": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\MotoApp_CassidyPerry.csproj",
+              "RelativeDocumentMoniker": "MotoApp_CassidyPerry.csproj",
+              "ToolTip": "C:\\Users\\Cassi\\source\\repos\\MotoApp_CassidyPerry\\MotoApp_CassidyPerry.csproj",
+              "RelativeToolTip": "MotoApp_CassidyPerry.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-22T22:12:14.075Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
